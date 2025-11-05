@@ -201,7 +201,7 @@ NavSatTransform::NavSatTransform(const rclcpp::NodeOptions & options)
       &NavSatTransform::odomCallback, this, _1), subscriber_options);
 
   gps_sub_ = this->create_subscription<sensor_msgs::msg::NavSatFix>(
-    "gps/fix", custom_qos, std::bind(&NavSatTransform::gpsFixCallback, this, _1),
+    "gps/data", custom_qos, std::bind(&NavSatTransform::gpsFixCallback, this, _1),
     subscriber_options);
 
   if (!use_odometry_yaw_ && !use_manual_datum_) {

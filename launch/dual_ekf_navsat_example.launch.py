@@ -57,7 +57,7 @@ def generate_launch_description():
 	        output='screen',
             parameters=[parameters_file_path],
             remappings=[('imu', 'imu/data'),
-                        ('gps/fix', 'gps/fix'), 
+                        ('gps/fix', 'gps/data'), 
                         ('gps/filtered', 'gps/filtered'),
                         ('odometry/gps', 'odometry/gps'),
                         ('odometry/filtered', 'odometry/global')]           
